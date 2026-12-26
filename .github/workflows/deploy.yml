@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: ./tech-major-compass
+        working-directory: ./ki-mama-cs-na-ds
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 20
           cache: 'npm'
-          cache-dependency-path: ./tech-major-compass/package-lock.json
+          cache-dependency-path: ./ki-mama-cs-na-ds/package-lock.json
       - name: Install dependencies
         run: npm ci
       - name: Setup Pages
@@ -38,7 +38,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./tech-major-compass/dist
+          path: ./ki-mama-cs-na-ds/dist
 
   deploy:
     environment:

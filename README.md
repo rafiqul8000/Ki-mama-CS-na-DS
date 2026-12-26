@@ -1,4 +1,4 @@
-# 🧭 Tech Major Compass
+# 🧭 কি মামা, CS না DS? (Ki Mama CS na DS)
 
 **SWE, CSE, CIS ও ITM স্টুডেন্টদের জন্য Major Selection & Job Market Research ওয়েব অ্যাপ।**
 

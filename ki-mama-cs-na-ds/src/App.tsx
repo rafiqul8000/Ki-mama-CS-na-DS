@@ -69,7 +69,7 @@ export function App() {
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-display text-lg font-extrabold tracking-tight text-[#14161F]">
-                  Tech Major Compass
+                  কি মামা, CS না DS?
                 </span>
                 <FloatingBadge className="hidden sm:inline-flex bg-emerald-100 text-emerald-800 border border-emerald-200">
                   <Sparkles className="h-3 w-3" /> Open Access
@@ -179,7 +179,7 @@ export function App() {
       </main>
 
       <footer className="mt-14 border-t border-slate-200/80 py-7 text-center text-xs font-medium text-slate-500">
-        Tech Major Compass — No Login Required · Built for SWE, CSE, CIS & ITM Students
+        কি মামা, CS না DS? — No Login Required · Built for SWE, CSE, CIS & ITM Students
       </footer>
     </div>
   );
